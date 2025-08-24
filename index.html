@@ -1,0 +1,380 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional mining and logistics services for resource extraction and transportation">
+    <title>Global Mining & Logistics | Resource Extraction & Transportation Experts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Outernorm<span>Mining</span>Logistics</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#tracking">Tracking</a></li>
+                    <li><a href="#safety">Safety</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#client-portal" class="btn btn-primary">Client Portal</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero section with key value proposition -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Outernorm Mining & Logistics Solutions</h1>
+                <p>Extracting resources and delivering excellence across continents with cutting-edge technology and safety-first approach</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Our Services</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services section (mining and logistics) -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-hard-hat service-icon"></i>
+                    <h3>Surface Mining</h3>
+                    <p>Open-pit and strip mining operations with advanced extraction techniques for maximum efficiency.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mountain service-icon"></i>
+                    <h3>Underground Mining</h3>
+                    <p>Safe and efficient underground mining operations with modern tunneling and extraction methods.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-truck service-icon"></i>
+                    <h3>Transportation</h3>
+                    <p>End-to-end logistics solutions for bulk commodities with specialized equipment and routes.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-warehouse service-icon"></i>
+                    <h3>Storage Solutions</h3>
+                    <p>Secure warehousing and inventory management for raw materials and finished products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project tracking dashboard -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Active Projects</h2>
+            <div class="project-dashboard">
+                <div class="dashboard-header">
+                    <h3>Project Status Dashboard</h3>
+                    <div class="filter-controls">
+                        <select id="project-filter">
+                            <option>All Projects</option>
+                            <option>Active</option>
+                            <option>Completed</option>
+                            <option>On Hold</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="project-grid" id="project-grid">
+                    <!-- Project cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client portal access -->
+    <section id="client-portal" class="client-portal">
+        <div class="container">
+            <div class="portal-content">
+                <h2>Client Portal Access</h2>
+                <p>Access real-time project updates, logistics tracking, and documentation through our secure client portal.</p>
+                <div class="portal-features">
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Real-time Analytics</h3>
+                        <p>Monitor project progress and KPIs</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-file-contract"></i>
+                        <h3>Document Management</h3>
+                        <p>Access contracts, reports, and certificates</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-comments"></i>
+                        <h3>Direct Communication</h3>
+                        <p>Connect with project managers instantly</p>
+                    </div>
+                </div>
+                <div class="portal-login">
+                    <a href="#" class="btn btn-primary">Login to Portal</a>
+                    <a href="#" class="btn btn-secondary">Request Access</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-time logistics status -->
+    <section id="tracking" class="logistics-tracking">
+        <div class="container">
+            <h2 class="section-title">Logistics Tracking</h2>
+            <div class="tracking-container">
+                <div class="tracking-controls">
+                    <div class="tracking-input">
+                        <input type="text" id="tracking-id" placeholder="Enter tracking ID">
+                        <button id="track-btn" class="btn btn-primary">Track</button>
+                    </div>
+                    <div class="tracking-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="in-transit">In Transit</button>
+                        <button class="filter-btn" data-filter="delivered">Delivered</button>
+                        <button class="filter-btn" data-filter="delayed">Delayed</button>
+                    </div>
+                </div>
+                <div class="tracking-map">
+                    <div id="map-container">
+                        <!-- Interactive map will be implemented with JavaScript -->
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>Interactive Logistics Map</p>
+                            <p class="small">Real-time tracking visualization</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tracking-details">
+                    <h3>Shipment Details</h3>
+                    <div id="shipment-info">
+                        <p>Enter a tracking ID to view shipment details</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive maps section -->
+    <section class="interactive-maps">
+        <div class="container">
+            <h2 class="section-title">Outernorm Operations</h2>
+            <div class="map-section">
+                <div class="map-container">
+                    <div id="world-map">
+                        <!-- World map visualization -->
+                        <div class="map-placeholder">
+                            <i class="fas fa-globe-americas"></i>
+                            <p>Global Operations Map</p>
+                            <p class="small">Click on regions to view project details</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-info">
+                    <h3>Regional Operations</h3>
+                    <div class="region-list">
+                        <div class="region active" data-region="africa">
+                            <h4>Africa</h4>
+                            <p>12 Active Projects</p>
+                        </div>
+                        <div class="region" data-region="asia">
+                            <h4>Asia</h4>
+                            <p>8 Active Projects</p>
+                        </div>
+                        <div class="region" data-region="americas">
+                            <h4>Americas</h4>
+                            <p>15 Active Projects</p>
+                        </div>
+                        <div class="region" data-region="europe">
+                            <h4>Europe</h4>
+                            <p>5 Active Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety measures -->
+    <section id="safety" class="safety">
+        <div class="container">
+            <h2 class="section-title">Safety & Compliance</h2>
+            <div class="safety-content">
+                <div class="safety-image">
+                    <img src="https://images.unsplash.com/photo-1594165586697-3fc5adb4c49f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Safety training session">
+                </div>
+                <div class="safety-info">
+                    <h3>Our Commitment to Safety</h3>
+                    <p>At Outernorm Mining & Logistics, we maintain the highest safety standards across all our operations. Our comprehensive safety program includes:</p>
+                    <ul>
+                        <li>Regular safety training for all personnel</li>
+                        <li>Advanced risk assessment protocols</li>
+                        <li>Emergency response procedures</li>
+                        <li>Continuous monitoring and improvement</li>
+                        <li>Compliance with international standards</li>
+                    </ul>
+                    <div class="safety-stats">
+                        <div class="stat">
+                            <h4>0</h4>
+                            <p>Lost Time Incidents</p>
+                        </div>
+                        <div class="stat">
+                            <h4>99.9%</h4>
+                            <p>Compliance Rate</p>
+                        </div>
+                        <div class="stat">
+                            <h4>1000+</h4>
+                            <p>Hours of Safety Training</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News/blog section -->
+    <section class="news">
+        <div class="container">
+            <h2 class="section-title">Industry News</h2>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mining technology">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">June 15, 2024</span>
+                        <h3>Advancements in Mining Technology</h3>
+                        <p>New automation technologies are revolutionizing mining operations for improved efficiency and safety.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1560421683-2587f1590bc5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sustainable logistics">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">May 28, 2024</span>
+                        <h3>Sustainable Logistics Solutions</h3>
+                        <p>Our commitment to reducing carbon footprint through innovative transportation methods.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Safety award">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">April 10, 2024</span>
+                        <h3>Safety Excellence Recognition</h3>
+                        <p>Outernorm Mining & Logistics receives industry award for outstanding safety performance.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have questions about our services or want to discuss a project? Reach out to our team.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Headquarters</h4>
+                                <p>123 Mining District, Bokfontein, South Africa</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+27 76 765 2045</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>ledikwa@Outernorm.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Outernorm<span>Mining</span>Logistics</h2>
+                    <p>Extracting resources and delivering excellence across continents</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#safety">Safety</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Outernorm Mining & Logistics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
